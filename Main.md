@@ -29,8 +29,8 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest1.java
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest2.java
 * 4. 네번째 예제(연산)
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest3.java
-* 5. 다섯번째 예제(참조 변수 scanner)
-
+* 5. 다섯번째 예제(참조 변수 scanner 입력)
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest4.java
 
 
 
