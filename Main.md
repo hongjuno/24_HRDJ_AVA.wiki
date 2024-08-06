@@ -21,16 +21,20 @@ https://github.com/naver/d2codingfont
 대소문자 구분, 대문자 = 클래스, 소문자 = 객체
 
 ### 예제
-* 1. 첫번째 예제 
+* 1번째 예제 
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Hello.java
-* 2. 두번째 예제(기본형 변수)
+* 2번째 예제(기본형 변수)
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest1.java
-* 3. 세번째 예제(변수 문제)
+* 3번째 예제(변수 문제)
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest2.java
-* 4. 네번째 예제(연산)
+* 4번째 예제(연산)
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest3.java
-* 5. 다섯번째 예제(참조 변수 scanner 입력)
+* 5번째 예제(참조 변수 scanner 입력)
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest4.java
+* 6번째 예제(scanner 문제)
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest5.java
+* 7번째 예제(4칙연산 이용한 간단한 계산기
+
 
 
 
