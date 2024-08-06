@@ -34,7 +34,7 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest4.java
 * 6번째 예제(scanner 문제)
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest5.java
 * 7번째 예제(4칙연산 이용한 간단한 계산기
-
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest6.java
 
 
 
