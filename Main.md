@@ -6,6 +6,7 @@ https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows
 https://www.eclipse.org/downloads/
 * 3. 교수님 github
 https://github.com/heegyun/HRD_Java
+https://github.com/heegyun/24_HRD_JAVA(수업)
 * 4. 프로그래머스, 코드업
 https://programmers.co.kr/
 https://codeup.kr/
