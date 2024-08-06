@@ -25,6 +25,7 @@ https://github.com/naver/d2codingfont
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Hello.java
 * 2. 두번째 예제(기본형 변수)
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest1.java
+* 3. 세번째 예제(변수 문제)
 
 
 
