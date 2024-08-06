@@ -18,6 +18,10 @@ https://codeup.kr/
 2. 자바
 대소문자 구분, 대문자 = 클래스, 소문자 = 객체
 
+### 예제
+* 1. 첫번째 예제 
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Hello.java
+
 
 
 
