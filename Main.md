@@ -9,3 +9,17 @@ https://github.com/heegyun/HRD_Java
 * 4. 프로그래머스, 코드업
 https://programmers.co.kr/
 https://codeup.kr/
+1. 이클립스
+>  자바 클래스 이름 = 대문자
+>  method = 함수역할
+>  개발자 폰트 = d2폰트 네이버공유
+>  폰트 변경 window - Preferenecs - font검색 - edit
+
+2. 자바
+대소문자 구분, 대문자 = 클래스, 소문자 = 객체
+
+
+
+
+
+ 
