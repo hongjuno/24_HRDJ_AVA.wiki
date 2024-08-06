@@ -37,6 +37,9 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest5.java
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest6.java
 
 
+## 자바 02
+
+
 
 
 
