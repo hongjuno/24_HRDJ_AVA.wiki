@@ -55,10 +55,13 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/IfExam2.java
 
 > switch문 - 변수값에 따라 case를 실행
 2. 반복문(for문, while문, do-while문) 
+> for문 예제
 
+> while문 예제
 
+> continue문 예제
 
-
+> Random 클래스 예제
 
 
 
