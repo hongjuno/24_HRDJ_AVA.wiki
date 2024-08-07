@@ -38,6 +38,15 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest6.java
 
 
 ## 자바 02
+1. 비교 연산자 : 동등(==,!=) 또는 크기(>,<,>=,=<)를 평가해서 boolean 타입인 true/false를 산출
+                문자열을 비교할 때는 동등(==,!=)연산자를 대신하여 equals과 !equals를 사용
+
+* 조건문과 반복문
+1. 조건문(if문, switch문)
+> switch문 - 변수값에 따라 case를 실행
+           - 
+
+
 
 
 
