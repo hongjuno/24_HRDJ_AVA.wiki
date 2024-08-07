@@ -81,7 +81,7 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Game1.java
 * 참조 타입
 1. stack(지역 변수)
 2. hip(주소)
-
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/RefType.java
 
 
 
