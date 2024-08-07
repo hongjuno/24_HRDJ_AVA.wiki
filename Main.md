@@ -52,16 +52,28 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest6.java
 > if문 예제 
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/IfExam.java
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/IfExam2.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/IfExam3.java
 
 > switch문 - 변수값에 따라 case를 실행
+
 2. 반복문(for문, while문, do-while문) 
 > for문 예제
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/ForExam1.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/ForExam2.java
 
 > while문 예제
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/WhileExam1.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/WhileExam2.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/WhileExam3.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/WhileExam4.java
 
 > continue문 예제
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/ConExam1.java
 
 > Random 클래스 예제
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/RandomExam.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/RandomExam2.java
+
 
 
 
