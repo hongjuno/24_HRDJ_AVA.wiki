@@ -74,7 +74,8 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/ConExam1.java
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/RandomExam.java
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/RandomExam2.java
 
-
+> 3,6,9게임
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Game1.java
 
 
 
