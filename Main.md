@@ -21,19 +21,19 @@ https://github.com/naver/d2codingfont
 대소문자 구분, 대문자 = 클래스, 소문자 = 객체
 
 ### 예제
-* 1번째 예제 
+> 1번째 예제 
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Hello.java
-* 2번째 예제(기본형 변수)
+>  2번째 예제(기본형 변수)
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest1.java
-* 3번째 예제(변수 문제)
+>  3번째 예제(변수 문제)
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest2.java
-* 4번째 예제(연산)
+>  4번째 예제(연산)
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest3.java
-* 5번째 예제(참조 변수 scanner 입력)
+>  5번째 예제(참조 변수 scanner 입력)
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest4.java
-* 6번째 예제(scanner 문제)
+>  6번째 예제(scanner 문제)
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest5.java
-* 7번째 예제(4칙연산 이용한 간단한 계산기
+>  7번째 예제(4칙연산 이용한 간단한 계산기
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest6.java
 
 
@@ -45,7 +45,7 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest6.java
 1. 조건문(if문, switch문)
 > if문 예제 
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/IfExam.java
-
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/IfExam2.java
 
 > switch문 - 변수값에 따라 case를 실행
 2. 반복문(for문, while문, do-while문) 
