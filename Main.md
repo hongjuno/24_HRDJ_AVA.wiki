@@ -43,8 +43,12 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/VarTest6.java
 
 * 조건문과 반복문
 1. 조건문(if문, switch문)
+> if문 예제 
+
+
 > switch문 - 변수값에 따라 case를 실행
-           - 
+2. 반복문(for문, while문, do-while문) 
+
 
 
 
