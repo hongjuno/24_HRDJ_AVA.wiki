@@ -84,6 +84,43 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Game1.java
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/RefType.java
 
 
+## 자바 03
+
+> 배열 예제
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/ArrayCreateByValueListExample.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/ArrayCreateByValueListExample2.java
+
+> 열거(Enum) 타입, Calendar
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Week.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/WeekExample.java
+
+> while문과 Scanner의 nextLine() 메소드를 이용한 점수 분석 프로그램
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Score1.java
+
+* 6장 
+> 객체는 속성(필드) 동작(메소드)으로 구성
+> 객체 지향 프로그래밍(OPP) - 객체 객체들을 먼저 만들고, 이 객체들을 하나씩 조립해서 완성된 프로그래밍 기법
+> 클래스로부터 객체를 생성하려면 객체 생성 연산자인 new가 필요
+
+> 클래스 구성 멤버
+1. 필드 : 객체의 데이터가 저장되는 곳
+> 객체 모델링
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Person.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/JobApp.java
+
+2. 생성자 : 객체 생성 시 초기화 역할 담당
+
+> car
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Car.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/CarExample.java
+
+3. 메소드 : 객체의 동작으로 호출 시 실행하는 블록
+> 계산기
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Calculator.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/CalculatorTest.java
+
+
+
 
 
  
