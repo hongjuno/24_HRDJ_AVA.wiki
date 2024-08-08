@@ -119,6 +119,10 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/CarExample.java
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Calculator.java
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/CalculatorTest.java
 
+>6장 13,14,15 문제(클래스)
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Member.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/MemberService.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/MemberTest.java
 
 
 
