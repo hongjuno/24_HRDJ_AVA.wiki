@@ -133,21 +133,34 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/MemberTest.java
 
 ## 자바 04
 - 반환과 매개변수 별 특징 main
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/Main.java
 
 - 구인직업 좝 펄쓴
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/Person.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/JobApp.java
 
 - getter, setter carexam
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/CarExam.java
 
 
 -은행 4개
-
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/Account.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/BankApplication.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/Account2.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/BankApplication2.java
 
 > 7장
 - 스마트폰 extend
-
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/Phone.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/SmartPhone.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/SmartPhoneExample.java
 
 - tire,car
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/Tire.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/HankookTire.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/KumhoTire.java
 
+- 게임
 
 
 
