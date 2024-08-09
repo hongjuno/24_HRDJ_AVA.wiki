@@ -91,6 +91,8 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/ArrayCreateByValueListExample.
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/ArrayCreateByValueListExample2.java
 
 > 열거(Enum) 타입, Calendar
+- 데이터 중에는 몇가지 한정된 값을 갖는 경우가 있다. 예를들어 요일은 월, 화,수,목,금,토,일이라는 7개의 값 을 , 계절은 봄,여름,가을 ,겨울이라는 4개 값을 갖는다. 이와 같이 한정된 값을 갖는 타입을 열거 타입 이라고 한다.
+public enum Week{ MONDAY,..}
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Week.java
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/WeekExample.java
 
@@ -115,6 +117,10 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Car.java
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/CarExample.java
 
 3. 메소드 : 객체의 동작으로 호출 시 실행하는 블록
+- 반환타입 있고, 매개변수 있는 메소드 : int a (int a, int b)
+- 반환타입 있고, 매개변수 없는 메소드 : int a ()
+- 반환타입 없고, 매개변수 있는 메소드 : void a (int a, int b)
+- 반환타입 없고, 매개변수 없는 메소드 : void a ()
 > 계산기
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Calculator.java
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/CalculatorTest.java
@@ -123,6 +129,25 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/CalculatorTest.java
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/Member.java
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/MemberService.java
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/MemberTest.java
+
+
+## 자바 04
+- 반환과 매개변수 별 특징 main
+
+- 구인직업 좝 펄쓴
+
+- getter, setter carexam
+
+
+-은행 4개
+
+
+> 7장
+- 스마트폰 extend
+
+
+- tire,car
+
 
 
 
