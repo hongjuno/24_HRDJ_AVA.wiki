@@ -161,7 +161,7 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/HankookTire.java
 https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/KumhoTire.java
 
 - 게임
-
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day04/GameCharacterTest.java
 
 
 
