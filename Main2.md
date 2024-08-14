@@ -41,10 +41,11 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day05/SwingTest.java
 https://github.com/hongjuno/24_HRDJ_AVA/tree/main/day06
 
 > 예외처리 account, insuff
-
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day06_1/AccountExample.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day06_1/InsufficientException.java
 
 > FileWriter
-
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day06_1/FileWirteExample.java
 
 ## 자바 07
 ### 18장 자바 입출력 
@@ -55,6 +56,19 @@ https://github.com/hongjuno/24_HRDJ_AVA/tree/main/day06
 
 데이터 소스o===============================>o프로그램o====================>o 데이터 목적지
                     입력 스트림                           출력 스트림
+
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day07/InputStreamTest.java
+
+> 키보드로 입력받고 파일로 출력하는 ex
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day07/Fileout.java
+
+> 파일 복사기능
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day07/FileCopyAndConsoleOut.java
+
+
+> 파일 ex
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day07/FilesExample.java
+
 
 2. 스트림의 특징
 > FIFO구조
@@ -81,12 +95,17 @@ https://github.com/hongjuno/24_HRDJ_AVA/tree/main/day06
 > 먼저 클리이언트가 서비스를 요청하고 서버는 처리 결과를 응답으로 제공
 
 
-> inet
-
+> ip 주소 
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day07/InetAddressExample.java
 
 > TCP           server, clinet
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day07/ServerExample.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day07/ClientExample.java
 
 > EchoServer
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day07/EchoServer.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day07/EchoClient.java
+
 
 ### 14장 멀티 스레드
 > 스레드 : 코드의 실행 흐름
@@ -100,6 +119,7 @@ https://github.com/hongjuno/24_HRDJ_AVA/tree/main/day06
 - 멀티 스레드 프로그램을 개발 시 먼저 몇 개의 작업을 병렬로 실행할지 결정하고 각 작업 별로 스레드를 생성 
 
 
+## 자바 08
 > 콘솔
 
 
