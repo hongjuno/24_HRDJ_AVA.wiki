@@ -120,6 +120,20 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day07/EchoClient.java
 
 
 ## 자바 08
-> 콘솔
+> 서버, 클라이언트간의 대화    콘솔 두개
+
+
+> 멀티 클라이언트 2개
+
+
+### 15장 컬렉션
+> 7번 문제 리스트 
+
+
+
+
+
+
+
 
 
