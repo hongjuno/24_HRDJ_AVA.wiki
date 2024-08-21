@@ -10,12 +10,26 @@
 > CallableStatement - DB에 저장되어있는 프로시저와 함수를 호출할 때 사용 
 
 
-> sql과 이클립스 연결
-
-
+> sql과 이클립스 연결, workbench
+https://github.com/hongjuno/24_HRDJ_AVA/tree/main/day09
 
 
 ## 자바 10
-> 콘넥트2개
+> JDBC 드라이버 로딩, 데이터 베이스 연결
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day10/ConnectDB.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day10/ConnectDBTest.java
 
-> 브로드. ㄷ이터 모델, 브로드 exp
+
+> 게시판 생성
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day10/Board.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day10/DataModel.java
+https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day10/BoardExample.java
+
+
+
+## 자바 11
+
+
+
+
+
