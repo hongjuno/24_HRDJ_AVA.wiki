@@ -28,7 +28,18 @@ https://github.com/hongjuno/24_HRDJ_AVA/blob/main/day10/BoardExample.java
 
 
 ## 자바 11
+1. 자바 개발도구설치 : JDKJAVA(JAVA SE)
+2. 안드로이드 SDK 설치(JAVA EE)
+3. 에뮬레이터 설치
 
+Activity_main.xml : 앱의 레이아웃 즉 화명 구성을 담당하는 파일
+MainActivity.java : xml에 배치된 위젯등릐 기능을 구현하는 파일
+
+오버로딩 : 함수 이름은 동일하지만 매개변수 개수/타입이 다른 함수를 만드는 것
+오버라이딩 : 상속에서 쓰이는 개념으로, 부모 클래스의 함수를 자식 클래스에서 재정의하여 사용하는 것
+< /> : 태그
+
+ 
 
 
 
