@@ -62,6 +62,19 @@ Button을 생성한 후에 onClickListener를 구현하고 각 이벤트 처리
 호출 
 
 
+### 안드리오 스튜디오 03
+
+new 연산자 : 객체를 생성해주는 역할
+클래스 :  멤버 변수(필드)와 멤버 함수(메서드)로 구성
+생성자 : 객체가 생성될 때 자동으로 호출되는 특수 목적의 멤버함수(메소드)로 객체의 초기화를 위해 사용된다.
+
+4가지 상태 : 실행(active), 일시 정지(Pause), 정지(stop), 불실행(lnactive)
+--> onCreate(), onStart(), onRestart(), onResume(), onPause(), onStop(), onDestrory()
+
+
+
+
+
 
 
 
