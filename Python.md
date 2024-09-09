@@ -34,4 +34,25 @@
 * 함수 : 수학 '함수'의 개념과 영어 단어 function이 가지는 '기능‘의 의미를 포함
 * ex) print(), input(), range(), list(), append(), remove()
 
+* 함수의 4가지 유형
+1. 소비형 - def function (x):
+             to do code here
+
+2. 생산형 - def function (None) -> int:
+             to do code here
+
+3. 함수형 - def function (param:int) -> int:
+             to do code here
+             return 
+
+4. show, display 형 - def show_function():
+
+
+
+
+
+
+
+
+
 
