@@ -47,6 +47,8 @@
 
 4. show, display 형 - def show_function():
 
+* csv(comma-separated values) - 몇 가지 필드를 쉼표(,)로 구분한 텍스트 데이터 및 텍스트 파일
+
 
 
 
